@@ -182,6 +182,7 @@
    "7494",
    "7496",
    "7497",
+   "7498",
    "7498"
   ]
  },
@@ -238,8 +239,8 @@
   "salta_rg": 0,
   "salta_sipot": 0,
   "salta_noticias": 0,
-  "mis_rg_2026": 1,
-  "mis_rg_indice": 1,
+  "mis_rg_2026": 0,
+  "mis_rg_indice": 0,
   "mis_agentes": 0,
   "mis_formato_archivos": 0,
   "mis_novedades": 0,
