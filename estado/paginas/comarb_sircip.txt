@@ -35,7 +35,7 @@ SIRCIP
 SIRCIP (Sistema Informático de Recaudación, Control e Información de Agentes de Percepción) es un sistema que tiene como objetivo armonizar y simplificar los regimenes de percepción locales del impuesto sobre los Ingresos Brutos de las jurisdicciones adheridas.
 Acceso SIRCIP
 Agentes [https://portal.comarb.gob.ar/landing/login]
-Contribuyentes
+Contribuyentes [https://consultas.comarb.gob.ar/sura/coeficientes]
 Acerca del acceso con Clave Fiscal Federal a Clave Fiscal ARCA
 Requerimientos para el acceso al sistema con autenticación de Clave Fiscal Federal o ARCA. VER [https://www.ca.gob.ar/descargas/faqs/portal_federal/MesaAyuda_PFT_requerimiento_acceso_arca_evento_274.pdf]
 Preguntas Frecuentes
