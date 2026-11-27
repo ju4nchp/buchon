@@ -34,8 +34,8 @@ Excombatientes de Malvinas [https://www.arca.gob.ar/malvinas/]
 Facturación apócrifa [https://servicioscf.afip.gob.ar/Facturacion/facturasApocrifas/default.aspx]
 Constatación de comprobantes [https://serviciosweb.afip.gob.ar/genericos/comprobantes/Default.aspx]
 DOCUMENTO https://www.arca.gob.ar/sir/ayuda/documentos/Disenio-de-registro.pdf | tamaño 443875 | modificado 24/02/2025
-DOCUMENTO https://www.arca.gob.ar/sire/documentos/SIRE-especificacion-para-emision-por-lote.pdf | tamaño 873534 | modificado 08/01/2025
+DOCUMENTO https://www.arca.gob.ar/sire/documentos/SIRE-especificacion-para-emision-por-lote.pdf | tamaño 840952 | modificado 27/11/2026
 DOCUMENTO https://www.arca.gob.ar/sire/documentos/manualSIRE.pdf | tamaño 3525788 | modificado 08/01/2025
-DOCUMENTO https://www.arca.gob.ar/sire/documentos/SOAP-SIRE-IVA-Manualparaeldesarrollador_V1_0_0.pdf | tamaño 947275 | modificado 08/01/2025
+DOCUMENTO https://www.arca.gob.ar/sire/documentos/SOAP-SIRE-IVA-Manualparaeldesarrollador_V1_0_0.pdf | tamaño 971886 | modificado 27/11/2026
 DOCUMENTO https://www.arca.gob.ar/sire/documentos/Preguntas-Frecuentes-Importacion-Lote.pdf | tamaño 122226 | modificado 08/01/2025
 DOCUMENTO https://www.arca.gob.ar/sire/documentos/Preguntas-Frecuentes-WS.pdf | tamaño 140428 | modificado 08/01/2025
