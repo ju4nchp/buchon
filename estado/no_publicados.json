@@ -54,5 +54,12 @@
   "impacto": "bajo",
   "resumen": "COMARB reemplazó el PDF «SIRCIP - Listado de Agentes» por la versión 5, fechada el 20/11/2026, con 962 agentes. Para cada CUIT indica el período de inicio en SIRCIP (en su mayoría 12/2026; algunos 1/2027, 2/2027, 3/2027 o 4/2027). El documento aclara que la incorporación es progresiva y la definen las jurisdicciones, y que los agentes que no figuran siguen con los regímenes vigentes. No cambia el régimen, el diseño de registros ni las fechas generales ya avisadas; el PDF no detalla qué agentes se sumaron respecto de la versión anterior.",
   "link": "https://www.ca.gob.ar/sistemas/sircip"
+ },
+ {
+  "fecha": "30/11/2026",
+  "titulo": "COMARB publicó la versión 6 del listado de agentes de SIRCIP",
+  "impacto": "bajo",
+  "resumen": "El listado de agentes de SIRCIP pasó a la versión 6, fechada el 27/11/2026, con 961 agentes y el período de inicio de cada uno (12/2026 para la mayoría, otros entre 1/2027 y 4/2027). El documento aclara que los agentes que no figuran deben seguir aplicando los regímenes vigentes de cada jurisdicción. No cambia el diseño de registro ni las jurisdicciones de la primera etapa, que ya se avisaron. Solo importa a los clientes que aparezcan en el listado.",
+  "link": "https://www.ca.gob.ar/sistemas/sircip"
  }
 ]

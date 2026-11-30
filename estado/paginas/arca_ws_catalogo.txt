@@ -36,7 +36,7 @@ Ejemplos:
 [https://www.arca.gob.ar/ws/WSBFE/ejemplos/wsbfe_cliente_dotnet2-13.04.24.zip]
 Carta de Porte Electrónica (WSCPE)
 Manual del desarrollador:
-Versión 2.2.1 [https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf]
+Versión 2.2.2 [https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf]
 Certificados DNRPA (WSCTA)
 Permite la consulta por parte de la Dirección Nacional de los Registros de la Propiedad Automotor de los certificados CETA (Certificado de Transferencia de Automotores).
 Manual para el desarrollador [https://www.arca.gob.ar/ws/WSCTA/WSCTA-ManualParaElDesarrollador.pdf]
@@ -114,7 +114,32 @@ Manual para el desarrollador V 1.2 [https://www.arca.gob.ar/ws/tabaco/manual_wsl
 Manual para el desarrollador V 1.1 [https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.1.pdf]
 Manual para el desarrollador V 1.0 [https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.0.pdf]
 Liquidación Primaria de Granos (WSLPG)
-Manual para el desarrollador V. 1.25 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual-wslpg.pdf]
+Manual para el desarrollador V. 1.25 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual-wslpg-1-25.pdf]
+Manual para el desarrollador V. 1.24 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.24.pdf]
+Manual para el desarrollador V. 1.23 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.23.pdf]
+Manual para el desarrollador V. 1.22 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.22.pdf]
+Manual para el desarrollador V. 1.21 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.21.pdf]
+Manual para el desarrollador V. 1.20 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual-wslpg-120.pdf]
+Manual para el desarrollador V. 1.19 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.19.pdf]
+Manual para el desarrollador V. 1.18 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.18.pdf]
+Manual para el desarrollador V. 1.17 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.17.pdf]
+Manual para el desarrollador V. 1.16 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.16.pdf]
+Manual para el desarrollador V. 1.15 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.15.pdf]
+Manual para el desarrollador V. 1.14 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.14.pdf]
+Manual para el desarrollador V. 1.13 [https://www.arca.gob.ar/ws/WSLiquiGranos/manual_wslpg_1.13.pdf]
+Manual para el desarrollador V. 1.12 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualrWSLPGV112.pdf]
+Manual para el desarrollador V. 1.11 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualrWSLPGV111.pdf]
+Manual para el desarrollador V. 1.10 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV110.pdf]
+Manual para el desarrollador V. 1.9 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV19.pdf]
+Manual para el desarrollador V. 1.8 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV18.pdf]
+Manual para el desarrollador V. 1.7 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV17.pdf]
+Manual para el desarrollador V. 1.6 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV16.pdf]
+Manual para el desarrollador V. 1.5 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV15.pdf]
+Manual para el desarrollador V. 1.4 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV14.pdf]
+Manual para el desarrollador V. 1.3 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladoWSLPGV13.pdf]
+Manual para el desarrollador V. 1.2 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladoWSLPGV12.pdf]
+Manual para el desarrollador V. 1.1 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV11.pdf]
+Manual para el desarrollador V. 1 [https://www.arca.gob.ar/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV1.pdf]
 Ejemplos:
 [https://www.arca.gob.ar/ws/WSLiquiGranos/wslpg _cliente_dotnet2-13.04.16.zip]
 Liquidación Sector Pecuario (WSLSP)
@@ -279,7 +304,7 @@ DOCUMENTO https://www.arca.gob.ar/ws/agrREPROWEB/manual_desarrollador_wsagr.pdf 
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/WSBFE - Manual para el desarrollador_V1_1.pdf | tamaño 2161990 | modificado 13/08/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/WSBFE-GuiaAdicionalParaElProgramador.pdf | tamaño 119379 | modificado 17/07/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/ejemplos/wsbfe_cliente_dotnet2-13.04.24.zip | tamaño 181149 | modificado 20/02/2019
-DOCUMENTO https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf | tamaño 5588610 | modificado 27/07/2026
+DOCUMENTO https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf | tamaño 5591631 | modificado 30/11/2026
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/WSCTA-ManualParaElDesarrollador.pdf | tamaño 707712 | modificado 13/08/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/README.txt | tamaño 399 | modificado 20/02/2019
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/ejemplos/wscta-client-php.zip | tamaño 3676 | modificado 20/02/2019
@@ -314,7 +339,6 @@ DOCUMENTO https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.3.pdf | tamaño 24991
 DOCUMENTO https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.2.pdf | tamaño 2358838 | modificado 17/07/2025
 DOCUMENTO https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.1.pdf | tamaño 2368274 | modificado 17/07/2025
 DOCUMENTO https://www.arca.gob.ar/ws/tabaco/manual_wsltv_1.0.pdf | tamaño 2447850 | modificado 17/07/2025
-DOCUMENTO https://www.arca.gob.ar/ws/WSLiquiGranos/manual-wslpg.pdf | tamaño 5001567 | modificado 06/10/2026
 DOCUMENTO https://www.arca.gob.ar/ws/WSLiquiGranos/wslpg _cliente_dotnet2-13.04.16.zip | tamaño 108911 | modificado 01/08/2024
 DOCUMENTO https://www.arca.gob.ar/ws/WSLSP/README.txt | tamaño 452 | modificado 20/02/2019
 DOCUMENTO https://www.arca.gob.ar/ws/WSLSP/manual_wslsp_2.0.6.pdf | tamaño 821997 | modificado 23/06/2026
