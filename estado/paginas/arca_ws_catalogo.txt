@@ -358,7 +358,7 @@ DOCUMENTO https://www.arca.gob.ar/ws/WSLSP/manual_wslsp_1.1.pdf | tamaño 294383
 DOCUMENTO https://www.arca.gob.ar/ws/WSLSP/manual_wslsp_1.0.pdf | tamaño 2779613 | modificado 17/07/2025
 DOCUMENTO https://www.arca.gob.ar/ws/Mi-argentina/MiArgentina-Webservice-Manual-del-Desarrollador-v2.2.pdf | tamaño 625570 | modificado 23/07/2026
 DOCUMENTO https://www.arca.gob.ar/ws/WSSEG/WSSEG-GuiaAdicionalParaElProgramador.pdf | tamaño 91371 | modificado 17/07/2025
-DOCUMENTO https://www.arca.gob.ar/ws/documentacion/manuales/WSSEG-ManualParaElDesarrollador_ARCA.pdf | tamaño 992236 | modificado 30/07/2025
+DOCUMENTO https://www.arca.gob.ar/ws/documentacion/manuales/WSSEG-ManualParaElDesarrollador_ARCA.pdf | tamaño 1119412 | modificado 01/12/2026
 DOCUMENTO https://www.arca.gob.ar/ws/WSSEG/F136_MOTIVOS.txt | tamaño 1902 | modificado 20/07/2023
 DOCUMENTO https://www.arca.gob.ar/ws/WSSEG/README.txt | tamaño 491 | modificado 20/07/2023
 DOCUMENTO https://www.arca.gob.ar/ws/WSSEG/ejemplos/wsseg-client-php.zip | tamaño 5879 | modificado 20/07/2023

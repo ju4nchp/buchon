@@ -33,5 +33,10 @@
   "fecha": "27/11/2026",
   "titulo": "ARCA reemplazó el manual del web service de SIRE (versión 1.0.5) y la especificación del archivo de emisión por lote",
   "link": "https://www.arca.gob.ar/sire/ayuda/manuales.asp"
+ },
+ {
+  "fecha": "02/12/2026",
+  "titulo": "ARCA reemplazó el manual del desarrollador de WSFE (RG 4291): pasó de la versión 4.7 a la 4.8",
+  "link": "https://www.arca.gob.ar/ws/documentacion/manuales/manual-desarrollador-ARCA-COMPG.pdf"
  }
 ]
