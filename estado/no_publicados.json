@@ -68,5 +68,12 @@
   "impacto": "bajo",
   "resumen": "El listado tiene 961 agentes, con períodos de inicio entre 12/2026 y 3/2027 según el agente. Es una lista con nombre y apellido: no cambia el régimen ni el diseño de registro. Solo importa a los clientes que figuren en ella.",
   "link": "https://www.ca.gob.ar/sistemas/sircip"
+ },
+ {
+  "fecha": "07/12/2026",
+  "titulo": "COMARB actualizó el listado de jurisdicciones adheridas a SIRTAC: se incorpora CABA desde enero de 2027",
+  "impacto": "bajo",
+  "resumen": "El listado oficial de jurisdicciones adheridas a SIRTAC (última versión del 04/12/2026) incorpora a la Ciudad Autónoma de Buenos Aires (código 901) con vigencia desde el período 01/2027, según la Res. AGIP 431/26 del 05/11/2026. Siguen sin adherir Corrientes, Santa Fe y Tucumán. El listado no dice nada sobre cambios en el diseño de registro ni sobre los agentes alcanzados.",
+  "link": "https://www.ca.gob.ar/sistemas/sirtac"
  }
 ]
