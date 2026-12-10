@@ -62,7 +62,7 @@ Notificaciones
 [https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 Autogestión [https://web.arba.gov.ar/#Autogestion]
 Pagar [https://web.arba.gov.ar/#anclaPagar]
 Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
@@ -71,6 +71,6 @@ Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/Nuevo%20Disenio%20de%20Registro%20ARWeb%20Prod..pdf | tamaño 322933 | modificado 02/09/2025
 DOCUMENTO https://web.arba.gov.ar/sites/default/files/2023-12/intructivo_ddjj_ar_web.pdf | tamaño 7164909 | modificado 26/12/2023

@@ -196,7 +196,7 @@ Notificaciones
 [https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 Autogestión [https://web.arba.gov.ar/#Autogestion]
 Pagar [https://web.arba.gov.ar/#anclaPagar]
 Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
@@ -205,7 +205,7 @@ Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 DOCUMENTO https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2019/Res031-19.pdf | tamaño 2265421 | modificado 04/10/2019
 DOCUMENTO https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2023/Res027-23.pdf | tamaño 264915 | modificado 31/08/2023
 DOCUMENTO http://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2022/Res022-22.pdf | tamaño 475120 | modificado 01/09/2022

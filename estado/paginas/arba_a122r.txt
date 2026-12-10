@@ -61,7 +61,7 @@ Notificaciones
 [https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 Autogestión [https://web.arba.gov.ar/#Autogestion]
 Pagar [https://web.arba.gov.ar/#anclaPagar]
 Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
@@ -70,7 +70,7 @@ Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/a122r.pdf | tamaño 2717874 | modificado 18/09/2026
 DOCUMENTO https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2025/Res022-25.pdf | tamaño 377579 | modificado 29/08/2025
 DOCUMENTO https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2025/Res027-25.pdf | tamaño 70514 | modificado 18/11/2025

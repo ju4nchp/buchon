@@ -99,7 +99,7 @@ Notificaciones
 [https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 Autogestión [https://web.arba.gov.ar/#Autogestion]
 Pagar [https://web.arba.gov.ar/#anclaPagar]
 Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
@@ -108,7 +108,7 @@ Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 DOCUMENTO https://www.arba.gov.ar/Archivos/Publicaciones/20080130-dfe-dise%C3%B1opadron.pdf | tamaño 149479 | modificado 27/01/2020
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/regimen%20de%20rec%20x%20sujeto_nuevo%20dise%C3%B1o%20padr%C3%B3n.pdf | tamaño 200089 | modificado 27/01/2020
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/DiseniodePadronRN182021212021.pdf | tamaño 337041 | modificado 01/02/2023

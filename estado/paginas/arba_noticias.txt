@@ -13,6 +13,9 @@ COT [https://web.arba.gov.ar/agente/cot] [https://web.arba.gov.ar/agente/cot]
 [https://web.arba.gov.ar/atencion]
 [https://web.arba.gov.ar/buscar]
 Todas las noticias
+[https://web.arba.gov.ar/noticias/hasta-manana-hay-tiempo-para-pagar-con-descuento-del-10-la-ultima-cuota-del-ano-del]
+Hasta mañana hay tiempo para pagar con descuento del 10% la última cuota del año del Impuesto Automotor [https://web.arba.gov.ar/noticias/hasta-manana-hay-tiempo-para-pagar-con-descuento-del-10-la-ultima-cuota-del-ano-del]
+La Agencia de Recaudación de la Provincia de Buenos Aires (ARBA) informa que, hasta mañana, jueves 10 de diciembre, se puede pagar con descuento de hasta el 10% la...
 [https://web.arba.gov.ar/noticias/la-provincia-profundiza-la-progresividad-tributaria-y-bajara-la-patente-para-nueve-de-cada]
 La Provincia profundiza la progresividad tributaria y bajará la patente para nueve de cada diez vehículos [https://web.arba.gov.ar/noticias/la-provincia-profundiza-la-progresividad-tributaria-y-bajara-la-patente-para-nueve-de-cada]
 Cristian Girard presentó en la Legislatura bonaerense los principales lineamientos del proyecto enviado por el gobernador Axel Kicillof. La iniciativa consolida la baja del Impuesto Automotor...
@@ -28,9 +31,6 @@ La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) pondrá en mar
 [https://web.arba.gov.ar/noticias/arba-posterga-hasta-el-12-de-noviembre-el-vencimiento-de-la-cuota-9-del-impuesto-automotor]
 ARBA posterga hasta el 12 de noviembre el vencimiento de la cuota 9 del Impuesto Automotor y la cuota 4 del Rural [https://web.arba.gov.ar/noticias/arba-posterga-hasta-el-12-de-noviembre-el-vencimiento-de-la-cuota-9-del-impuesto-automotor]
 La Agencia de Recaudación de la Provincia de Buenos Aires (ARBA) informa que extendió hasta el jueves 12 de noviembre el vencimiento de la cuota 9 del Impuesto Automotor, la cuota 4 del...
-[https://web.arba.gov.ar/noticias/vence-la-ultima-cuota-del-ano-del-inmobiliario-urbano-edificado]
-Vence la última cuota del año del Inmobiliario Urbano Edificado [https://web.arba.gov.ar/noticias/vence-la-ultima-cuota-del-ano-del-inmobiliario-urbano-edificado]
-La Agencia de Recaudación de la Provincia de Buenos Aires (ARBA) informa que hasta hoy, martes 13 de octubre, se puede pagar con descuento de hasta el 10% la última...
 Paginación
 Página actual 1 [https://web.arba.gov.ar/noticias?page=0]
 Page 2 [https://web.arba.gov.ar/noticias?page=1]
@@ -86,7 +86,7 @@ Bonificaciones especiales para Planes de Pago. Conocé las condiciones y benefic
 [https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
 Autogestión [https://web.arba.gov.ar/#Autogestion]
 Pagar [https://web.arba.gov.ar/#anclaPagar]
 Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
@@ -95,4 +95,4 @@ Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
-Planes de Pago [https://web.arba.gov.ar/planes-de-pago]
+Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]
