@@ -68,7 +68,7 @@ Régimen de Recaudación Bancaria [https://www.rentastucuman.gob.ar/nomina/renta
 Registro Seccionales del Automotor [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/regautomotor.php]
 Registro de Agencias y Concesionarios - Art. 277 inc. 64 CTP [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/regagenciacons.php]
 Grandes Contribuyentes Impuesto de Sellos [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/nominasellos.php]
-Tabla de Valuación DGR â€“ PerÃ­odo Fiscal 2026 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2025.pdf]
+Tabla de Valuación DGR â€“ PerÃ­odo Fiscal 2027 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2026.pdf]
 Institucional
 Nuestra Historia [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwinstitucional/historia.php]
 Autoridades [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwinstitucional/autoridades.php]
@@ -108,6 +108,6 @@ DOCUMENTO https://extranet.rentastucuman.gov.ar/nomina/rentastuc2/nwaplicativos/
 DOCUMENTO https://extranet.rentastucuman.gov.ar/nomina/rentastuc2/nwaplicativos/sellosescri_ver3r10.exe | tamaño 7292131 | modificado 04/12/2025
 DOCUMENTO https://extranet.rentastucuman.gov.ar/nomina/rentastuc2/nwaplicativos/RG111_15.exe | tamaño 6850906 | modificado 17/06/2021
 DOCUMENTO https://extranet.rentastucuman.gov.ar/nomina/rentastuc2/nwaplicativos/liqsellos_ver1r4.exe | tamaño 6020813 | modificado 03/01/2025
-DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2025.pdf | tamaño 395641 | modificado 03/12/2024
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2026.pdf | tamaño 1986737 | modificado 10/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/ctp.pdf | tamaño 929164 | modificado 07/09/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf | tamaño 539819 | modificado 10/09/2026

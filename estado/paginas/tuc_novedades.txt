@@ -86,7 +86,7 @@ Régimen de Recaudación Bancaria [https://www.rentastucuman.gob.ar/nomina/renta
 Registro Seccionales del Automotor [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/regautomotor.php]
 Registro de Agencias y Concesionarios - Art. 277 inc. 64 CTP [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/regagenciacons.php]
 Grandes Contribuyentes Impuesto de Sellos [https://www.rentastucuman.gob.ar/nomina/rentastuc2/padrones_nominas/nominasellos.php]
-Tabla de Valuación DGR â€“ PerÃ­odo Fiscal 2026 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2025.pdf]
+Tabla de Valuación DGR â€“ PerÃ­odo Fiscal 2027 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2026.pdf]
 Institucional
 Nuestra Historia [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwinstitucional/historia.php]
 Autoridades [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwinstitucional/autoridades.php]
@@ -131,6 +131,6 @@ DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/noveda
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/Resolucion274_26.pdf | tamaño 1547207 | modificado 24/08/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/Resolucion232_26.pdf | tamaño 244943 | modificado 22/07/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/Resolucion202_26.pdf | tamaño 1528402 | modificado 26/06/2026
-DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2025.pdf | tamaño 395641 | modificado 03/12/2024
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2026.pdf | tamaño 1986737 | modificado 10/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/ctp.pdf | tamaño 929164 | modificado 07/09/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf | tamaño 539819 | modificado 10/09/2026
