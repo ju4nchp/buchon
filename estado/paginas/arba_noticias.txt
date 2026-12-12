@@ -13,6 +13,9 @@ COT [https://web.arba.gov.ar/agente/cot] [https://web.arba.gov.ar/agente/cot]
 [https://web.arba.gov.ar/atencion]
 [https://web.arba.gov.ar/buscar]
 Todas las noticias
+[https://web.arba.gov.ar/noticias/arba-recuerda-que-hoy-vence-la-tercera-etapa-del-plan-especial-para-regularizar-deudas-con]
+ARBA recuerda que hoy vence la tercera etapa del plan especial para regularizar deudas con descuentos de hasta el 30% [https://web.arba.gov.ar/noticias/arba-recuerda-que-hoy-vence-la-tercera-etapa-del-plan-especial-para-regularizar-deudas-con]
+Desde el 12 de diciembre continuará la última etapa, pero la bonificación quedará disponible únicamente para la cancelación al contado. Estar al día será requisito para...
 [https://web.arba.gov.ar/noticias/hasta-hoy-hay-tiempo-para-pagar-con-descuento-del-10-la-ultima-cuota-del-ano-del-impuesto]
 Hasta hoy hay tiempo para pagar con descuento del 10% la última cuota del año del Impuesto Automotor [https://web.arba.gov.ar/noticias/hasta-hoy-hay-tiempo-para-pagar-con-descuento-del-10-la-ultima-cuota-del-ano-del-impuesto]
 La Agencia de Recaudación de la Provincia de Buenos Aires (ARBA) informa que hasta hoy, jueves 10 de diciembre, se puede pagar con descuento de hasta el 10% la décima y...
@@ -28,9 +31,6 @@ La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) habilitó desd
 [https://web.arba.gov.ar/noticias/arba-lanza-un-plan-excepcional-para-que-contribuyentes-regularicen-deudas-y-accedan-los]
 ARBA lanza un plan excepcional para que contribuyentes regularicen deudas y accedan a los descuentos del próximo año [https://web.arba.gov.ar/noticias/arba-lanza-un-plan-excepcional-para-que-contribuyentes-regularicen-deudas-y-accedan-los]
 La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) pondrá en marcha desde el 26 de octubre un plan de pagos especial, destinado a facilitar la...
-[https://web.arba.gov.ar/noticias/arba-posterga-hasta-el-12-de-noviembre-el-vencimiento-de-la-cuota-9-del-impuesto-automotor]
-ARBA posterga hasta el 12 de noviembre el vencimiento de la cuota 9 del Impuesto Automotor y la cuota 4 del Rural [https://web.arba.gov.ar/noticias/arba-posterga-hasta-el-12-de-noviembre-el-vencimiento-de-la-cuota-9-del-impuesto-automotor]
-La Agencia de Recaudación de la Provincia de Buenos Aires (ARBA) informa que extendió hasta el jueves 12 de noviembre el vencimiento de la cuota 9 del Impuesto Automotor, la cuota 4 del...
 Paginación
 Página actual 1 [https://web.arba.gov.ar/noticias?page=0]
 Page 2 [https://web.arba.gov.ar/noticias?page=1]
@@ -42,7 +42,7 @@ Page 7 [https://web.arba.gov.ar/noticias?page=6]
 Page 8 [https://web.arba.gov.ar/noticias?page=7]
 Page 9 [https://web.arba.gov.ar/noticias?page=8]
 Siguiente página [https://web.arba.gov.ar/noticias?page=1]
-Última página Última [https://web.arba.gov.ar/noticias?page=34]
+Última página Última [https://web.arba.gov.ar/noticias?page=35]
 Institucional
 Autoridades [https://web.arba.gov.ar/autoridades]
 Prensa y Comunicación [https://web.arba.gov.ar/prensa-y-comunicacion]

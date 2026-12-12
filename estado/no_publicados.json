@@ -75,5 +75,12 @@
   "impacto": "bajo",
   "resumen": "El listado oficial de jurisdicciones adheridas a SIRTAC (última versión del 04/12/2026) incorpora a la Ciudad Autónoma de Buenos Aires (código 901) con vigencia desde el período 01/2027, según la Res. AGIP 431/26 del 05/11/2026. Siguen sin adherir Corrientes, Santa Fe y Tucumán. El listado no dice nada sobre cambios en el diseño de registro ni sobre los agentes alcanzados.",
   "link": "https://www.ca.gob.ar/sistemas/sirtac"
+ },
+ {
+  "fecha": "12/12/2026",
+  "titulo": "ARCA publicó SICORE 9.0 Release 26",
+  "impacto": "bajo",
+  "resumen": "El 11/12/2026 ARCA publicó la versión 9.0 Release 26 del aplicativo SICORE, diez días después del Release 25 (01/12/2026). La única novedad informada es «Mejoras en la aplicación», igual que en los releases 22 a 25; no menciona cambios de regímenes, tablas ni del diseño de importación. De la página de descarga se quitó el «Actualizador de Tabla» (R19, de enero de 2025). La página no dice por qué.",
+  "link": "https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/sistcontrolretenciones.asp"
  }
 ]

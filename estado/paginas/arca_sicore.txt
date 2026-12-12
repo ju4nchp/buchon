@@ -8,19 +8,24 @@ Clave Fiscal [https://auth.afip.gob.ar/contribuyente/]
 [https://www.arca.gob.ar/landing/]
 APLICATIVOS: Accedé a una guía que contiene cuestiones generales de los aplicativos y los pasos para la descarga e instalación, ingresá aquí [https://serviciosweb.afip.gob.ar/genericos/guiasPasoPaso/VerGuia.aspx?id=140] .
 Sistema de Control de Retenciones (SICORE)
-VERSIÓN: 9. 0 Release 25
+VERSIÓN: 9. 0 Release 26
 Novedades:
 Mejoras en la aplicación.
 NOTA:
 Recordá que al confeccionar tu Declaración Jurada deberás informar el campo CONDICIÓN. Podrás verificar las condiciones asociadas a los distintos regímenes dentro del aplicativo en el menú CONSULTA DE DECLARACIONES JURADAS en la opción CONSULTA DE REGÍMENES.
 Descargar:
-Aplicativo [https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R25-Instalador.zip] Actualizador de Tabla [https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R19-Actualizador.zip] Aplicativo SIAp [https://www.arca.gob.ar/aplicativos/siap/archivos/siap.zip]
-Fecha de publicación: 01/12/2026
+Aplicativo [https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R26-Instalador.zip] Aplicativo SIAp [https://www.arca.gob.ar/aplicativos/siap/archivos/siap.zip]
+Fecha de publicación: 11/12/2026
 Reseña de versiones anteriores no vigentes
 Versión
 ¿Vigente?
 Publicación
 Novedades y soluciones a problemas
+9. 0 Release 25
+01/12/2026
+Mejoras en la aplicación.
+NOTA:
+Recordá que al confeccionar tu Declaración Jurada deberás informar el campo CONDICIÓN. Podrás verificar las condiciones asociadas a los distintos regímenes dentro del aplicativo en el menú CONSULTA DE DECLARACIONES JURADAS en la opción CONSULTA DE REGÍMENES.
 9. 0 Release 24
 02/10/2026
 Mejoras en la aplicación.
@@ -484,6 +489,5 @@ Facturación apócrifa [https://servicioscf.afip.gob.ar/Facturacion/facturasApoc
 Constatación de comprobantes [https://serviciosweb.afip.gob.ar/genericos/comprobantes/Default.aspx]
 Su navegador Internet Explorer esta desactualizado.
 Para informarse y conseguir una versión compatible ( Internet Explorer 8 o superior ) por favor visite la página de descarga de Internet Explorer 8 [http://www.microsoft.com/es-ar/download/internet-explorer-8-details.aspx] .
-DOCUMENTO https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R25-Instalador.zip | tamaño 2078980 | modificado 01/12/2026
-DOCUMENTO https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R19-Actualizador.zip | tamaño 392224 | modificado 31/01/2025
+DOCUMENTO https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/archivos/SICORE-v900_R26-Instalador.zip | tamaño 2082374 | modificado 11/12/2026
 DOCUMENTO https://www.arca.gob.ar/aplicativos/siap/archivos/siap.zip | tamaño 10176551 | modificado 15/10/2010
