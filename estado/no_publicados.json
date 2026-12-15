@@ -82,5 +82,26 @@
   "impacto": "bajo",
   "resumen": "El 11/12/2026 ARCA publicó la versión 9.0 Release 26 del aplicativo SICORE, diez días después del Release 25 (01/12/2026). La única novedad informada es «Mejoras en la aplicación», igual que en los releases 22 a 25; no menciona cambios de regímenes, tablas ni del diseño de importación. De la página de descarga se quitó el «Actualizador de Tabla» (R19, de enero de 2025). La página no dice por qué.",
   "link": "https://www.arca.gob.ar/aplicativos/oprogramasimpositivos/sistcontrolretenciones.asp"
+ },
+ {
+  "fecha": "15/12/2026",
+  "titulo": "COMARB publicó la versión 9 del listado de agentes de SIRCIP",
+  "impacto": "bajo",
+  "resumen": "El listado de agentes de percepción de SIRCIP pasó a la versión 9, fechada el 11/12/2026, con 969 agentes. Cada agente tiene su período de inicio (12/2026, 1/2027, 2/2027, 3/2027 o 4/2027, según el caso). El documento aclara que los agentes que no figuran en el listado siguen aplicando los regímenes vigentes de cada jurisdicción. La página no detalla qué agentes se agregaron o se quitaron respecto de la versión anterior (el archivo pasó de 159034 a 158567 bytes).",
+  "link": "https://www.ca.gob.ar/sistemas/sircip"
+ },
+ {
+  "fecha": "15/12/2026",
+  "titulo": "DGR Salta: RG 13/2026, modificaciones al régimen de retenciones (RG 08/2003) y de percepciones (RG 06/2005)",
+  "impacto": "bajo",
+  "resumen": "DGR Salta publicó la RG 13/2026 con la descripción «Modificaciones al Régimen de Retenciones (R.G. N° 08/2003) y al Régimen de Percepciones (R.G. N° 06/2005)». No se pudo leer el texto: el PDF no se descarga (el sitio devuelve una página vacía o un error 404). No se sabe qué cambia ni desde cuándo rige. Queda en impacto bajo solo porque el criterio no permite poner alto o medio sin haber leído la norma: alguien tiene que leerla a mano.",
+  "link": "https://www.dgrsalta.gov.ar/informacionFisc/resolucionesPopUp/2026/RG%2013-2026.pdf"
+ },
+ {
+  "fecha": "15/12/2026",
+  "titulo": "DGR Salta: RG 14/2026, Sistema de Recaudación de Percepciones a las Importaciones (SIRPEI)",
+  "impacto": "bajo",
+  "resumen": "DGR Salta publicó la RG 14/2026 sobre el Sistema de Recaudación de Percepciones a las Importaciones (SIRPEI). No se pudo leer el texto porque el PDF no se descarga, así que no se sabe su alcance ni su vigencia. SIRPEI cubre las percepciones en aduana y no a los agentes de percepción comunes.",
+  "link": "https://www.dgrsalta.gov.ar/informacionFisc/resolucionesPopUp/2026/RG%2014-2026.pdf"
  }
 ]
