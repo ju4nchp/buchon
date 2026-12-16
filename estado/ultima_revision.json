@@ -1,7 +1,13 @@
 {
- "fecha": "2026-12-16T04:44+00:00",
- "fuentes_revisadas": 68,
- "novedades_de_esta_corrida": 9,
- "pendientes_en_total": 9,
- "errores": []
+ "fecha": "2026-12-16T19:54+00:00",
+ "fuentes_revisadas": 67,
+ "novedades_de_esta_corrida": 7,
+ "pendientes_en_total": 7,
+ "errores": [
+  {
+   "fuente": "ARBA: resoluciones normativas en el buscador de normas de la provincia (trae fecha de publicación)",
+   "error": "<HTTPError 502: 'Bad Gateway'>",
+   "fallas_seguidas": 1
+  }
+ ]
 }

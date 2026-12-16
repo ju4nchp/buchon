@@ -117,5 +117,12 @@
   "impacto": "bajo",
   "resumen": "En la página de SIPOT, la DGR Salta reemplazó tres textos actualizados: el régimen general de retenciones RG 08/2003 (antes actualizado a 05/2023), el de percepciones RG 06/2005 (antes a 02/2021) y SIRTAC RG 20/2020 (antes a 10/2020); los tres ahora dicen «Act. 12-26». Seguramente incorporan la RG 13/2026 (modificaciones a la RG 08/2003 y a la RG 06/2005), que ya se había dejado sin publicar porque tampoco se pudo leer. No se pudieron leer los PDF: el sitio devuelve una página vacía o un error 404. No se sabe qué cambia (alícuotas, mínimos, sujetos alcanzados) ni desde cuándo. Queda en bajo solo porque el criterio no permite poner alto o medio sin haber leído el texto: alguien tiene que abrirlo a mano desde el sitio de la DGR Salta.",
   "link": "https://api-test2.dgrsalta.gov.ar/contenidos-dinamicos-portales?filter=%7B%22where%22%3A%7B%22codigo%22%3A%7B%22inq%22%3A%5B13%2C16%2C37%5D%7D%7D%7D"
+ },
+ {
+  "fecha": "16/12/2026",
+  "titulo": "CABA: Ley 7019, Código Fiscal para el año 2027",
+  "impacto": "bajo",
+  "resumen": "La Ley 7019 (sancionada el 3/12/2026, publicada en el Boletín Oficial de la Ciudad el 16/12/2026) modifica el Código Fiscal para 2027. Incorpora los artículos 12 bis y 12 ter sobre responsables sustitutos, incluido el contratante, pagador o usuario de contribuyentes no residentes, y faculta a AGIP a designarlos; cambia la conversión de moneda extranjera de la base imponible (tipo de cambio oficial del día hábil anterior al hecho imponible, o tipo vendedor del Banco Nación) y varias bonificaciones y exenciones. En lo que se pudo leer (las primeras 12 páginas) no hay cambios a los regímenes de retención y percepción de IIBB ni a e-ARCIBA. Los responsables sustitutos dependen de que AGIP los reglamente.",
+  "link": "https://api-restboletinoficial.buenosaires.gob.ar/download/5450654"
  }
 ]

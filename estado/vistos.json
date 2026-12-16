@@ -219,7 +219,8 @@
    "7510",
    "7511",
    "7513",
-   "7514"
+   "7514",
+   "7515"
   ]
  },
  "fallas": {
@@ -248,7 +249,7 @@
   "arca_sire_normativa": 0,
   "arba_rn_2026": 0,
   "arba_rn_indice": 0,
-  "arba_rn_normas_gba": 0,
+  "arba_rn_normas_gba": 1,
   "arba_padron_sujeto": 0,
   "arba_normativa_agentes": 0,
   "comarb_rg_2026": 0,
