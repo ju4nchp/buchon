@@ -13,6 +13,9 @@ COT [https://web.arba.gov.ar/agente/cot] [https://web.arba.gov.ar/agente/cot]
 [https://web.arba.gov.ar/atencion]
 [https://web.arba.gov.ar/buscar]
 Todas las noticias
+[https://web.arba.gov.ar/noticias/mas-de-141-mil-planes-de-pago-formalizados-arba-inicia-la-ultima-etapa-del-regimen]
+Más de 141 mil planes de pago formalizados: ARBA inicia la última etapa del régimen especial para regularizar deudas [https://web.arba.gov.ar/noticias/mas-de-141-mil-planes-de-pago-formalizados-arba-inicia-la-ultima-etapa-del-regimen]
+La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) inició la última etapa de su plan especial de pagos, luego de registrar 141.036 consolidaciones de...
 [https://web.arba.gov.ar/noticias/arba-recuerda-que-hoy-vence-la-tercera-etapa-del-plan-especial-para-regularizar-deudas-con]
 ARBA recuerda que hoy vence la tercera etapa del plan especial para regularizar deudas con descuentos de hasta el 30% [https://web.arba.gov.ar/noticias/arba-recuerda-que-hoy-vence-la-tercera-etapa-del-plan-especial-para-regularizar-deudas-con]
 Desde el 12 de diciembre continuará la última etapa, pero la bonificación quedará disponible únicamente para la cancelación al contado. Estar al día será requisito para...
@@ -28,9 +31,6 @@ El primer tramo cerró con 91.678 consolidaciones y superó ampliamente la meta 
 [https://web.arba.gov.ar/noticias/arba-ofrece-hasta-40-de-descuento-para-regularizar-deudas]
 ARBA ofrece hasta 40% de descuento para regularizar deudas [https://web.arba.gov.ar/noticias/arba-ofrece-hasta-40-de-descuento-para-regularizar-deudas]
 La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) habilitó desde el lunes 26 de octubre un plan especial de pagos para regularizar deudas tributarias con...
-[https://web.arba.gov.ar/noticias/arba-lanza-un-plan-excepcional-para-que-contribuyentes-regularicen-deudas-y-accedan-los]
-ARBA lanza un plan excepcional para que contribuyentes regularicen deudas y accedan a los descuentos del próximo año [https://web.arba.gov.ar/noticias/arba-lanza-un-plan-excepcional-para-que-contribuyentes-regularicen-deudas-y-accedan-los]
-La Agencia de Recaudación de la provincia de Buenos Aires (ARBA) pondrá en marcha desde el 26 de octubre un plan de pagos especial, destinado a facilitar la...
 Paginación
 Página actual 1 [https://web.arba.gov.ar/noticias?page=0]
 Page 2 [https://web.arba.gov.ar/noticias?page=1]

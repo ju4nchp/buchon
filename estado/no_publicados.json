@@ -103,5 +103,19 @@
   "impacto": "bajo",
   "resumen": "DGR Salta publicó la RG 14/2026 sobre el Sistema de Recaudación de Percepciones a las Importaciones (SIRPEI). No se pudo leer el texto porque el PDF no se descarga, así que no se sabe su alcance ni su vigencia. SIRPEI cubre las percepciones en aduana y no a los agentes de percepción comunes.",
   "link": "https://www.dgrsalta.gov.ar/informacionFisc/resolucionesPopUp/2026/RG%2014-2026.pdf"
+ },
+ {
+  "fecha": "16/12/2026",
+  "titulo": "ARBA reemplazó el instructivo del COT (carga manual por el interactivo de internet)",
+  "impacto": "bajo",
+  "resumen": "En la página del COT, ARBA cambió el instructivo de 2024 (modificado el 27/02/2024) por un PDF nuevo con fecha 15/12/2026. Se leyeron las primeras 12 páginas: explica cómo se carga un COT a mano en la web (acceso, emisor de la documentación de la RG 1415, transportista, recorrido, operaciones, COT parciales y telefónicos). No menciona el diseño del archivo TXT ni el servicio de envío, y no trae historial de versiones ni dice qué cambió respecto del anterior.",
+  "link": "https://www.arba.gov.ar/archivos/Publicaciones/COT-CodigodeOperacionTrasladooTransporte.pdf"
+ },
+ {
+  "fecha": "16/12/2026",
+  "titulo": "DGR Salta actualizó a 12/2026 los textos ordenados de los regímenes de retención (RG 08/2003), percepción (RG 06/2005) y SIRTAC (RG 20/2020)",
+  "impacto": "bajo",
+  "resumen": "En la página de SIPOT, la DGR Salta reemplazó tres textos actualizados: el régimen general de retenciones RG 08/2003 (antes actualizado a 05/2023), el de percepciones RG 06/2005 (antes a 02/2021) y SIRTAC RG 20/2020 (antes a 10/2020); los tres ahora dicen «Act. 12-26». Seguramente incorporan la RG 13/2026 (modificaciones a la RG 08/2003 y a la RG 06/2005), que ya se había dejado sin publicar porque tampoco se pudo leer. No se pudieron leer los PDF: el sitio devuelve una página vacía o un error 404. No se sabe qué cambia (alícuotas, mínimos, sujetos alcanzados) ni desde cuándo. Queda en bajo solo porque el criterio no permite poner alto o medio sin haber leído el texto: alguien tiene que abrirlo a mano desde el sitio de la DGR Salta.",
+  "link": "https://api-test2.dgrsalta.gov.ar/contenidos-dinamicos-portales?filter=%7B%22where%22%3A%7B%22codigo%22%3A%7B%22inq%22%3A%5B13%2C16%2C37%5D%7D%7D%7D"
  }
 ]

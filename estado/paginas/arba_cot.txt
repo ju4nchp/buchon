@@ -129,7 +129,7 @@ El tipo de productos y las cantidades o pesos transportados, así como su valor 
 La documentación respaldatoria asociada.
 La distancia total del recorrido.
 Obtenida la Clave de Transporte, luego podrás autorizar a personas para que generen el COT [https://www.arba.gov.ar/Aplicaciones/AdministracionUsuarios.asp?op=TRA]
-Instructivo [https://web.arba.gov.ar/sites/default/files/2024-02/COT%20C%C3%B3digo%20de%20Operaci%C3%B3n%20Traslado%20o%20Transporteggti.pdf]
+Instructivo [https://www.arba.gov.ar/archivos/Publicaciones/COT-CodigodeOperacionTrasladooTransporte.pdf]
 El mismo se podrá generar a través de los siguientes medios:
 Carga manual
 Permite generar manualmente COTs, completar COTs pendientes, confirmar recepción de bienes o realizar consultas.
@@ -211,7 +211,7 @@ DOCUMENTO https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2023/
 DOCUMENTO http://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2022/Res022-22.pdf | tamaño 475120 | modificado 01/09/2022
 DOCUMENTO http://www.arba.gov.ar/archivos/Publicaciones/rn31-19.pdf | tamaño 2265422 | modificado 04/10/2019
 DOCUMENTO http://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2023/Res027-23.pdf | tamaño 264915 | modificado 31/08/2023
-DOCUMENTO https://web.arba.gov.ar/sites/default/files/2024-02/COT%20C%C3%B3digo%20de%20Operaci%C3%B3n%20Traslado%20o%20Transporteggti.pdf | tamaño 2373624 | modificado 27/02/2024
+DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/COT-CodigodeOperacionTrasladooTransporte.pdf | tamaño 2773815 | modificado 15/12/2026
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/cotserviciosconfirmacionentrega.pdf | tamaño 467599 | modificado 06/07/2021
 DOCUMENTO https://www.arba.gov.ar/archivos/Publicaciones/tabladecomprobantes.pdf | tamaño 465889 | modificado 22/04/2025
 DOCUMENTO https://web.arba.gov.ar/sites/default/files/2024-02/InstructivoCOTguiadelecturadeunacta_1.pdf | tamaño 3733867 | modificado 29/02/2024

@@ -30,12 +30,12 @@ label: Leyes | value: LEY
 label: Decretos | value: DECRETO
 label: Resoluciones Ministeriales | value: RESOLUCION MINISTERIAL
 label: Resoluciones Generales | value: RESOLUCION GENERAL
-label: RG Nº 08/2003 | value: /informacionFisc/resolucionesPopUp/2003/RG08-2003 - Reg.Gral.Retenciones - Act.05-23.pdf | desc: Retenciones AAEE-Act.05-23
-label: RG Nº 06/2005 | value: /informacionFisc/resolucionesPopUp/2005/RG06-2005 - Reg.Gral.Percepciones - Act.02-21.pdf | desc: Percepciones AAEE-Act.02-21
+label: RG Nº 08/2003 | value: /informacionFisc/resolucionesPopUp/2003/RG08-2003 - Reg.Gral.Retenciones - Act.12-26.pdf | desc: Retenciones AAEE-Act.12-26
+label: RG Nº 06/2005 | value: /informacionFisc/resolucionesPopUp/2005/RG06-2005 - Reg.Gral.Percepciones - Act.12-26.pdf | desc: Percepciones AAEE- Act.12-26
 label: RG Nº 05/2016 | value: /informacionFisc/resolucionesPopUp/2016/RG05-2016 - Exenciones AAEE - Act.05-21.pdf | desc: Exenciones AAEE-Act.05-21
 label: RG Nº 12/2016 | value: /informacionFisc/resolucionesPopUp/2016/RG 12-2016-PAGO A CUENTA AAEE-ACTUALIZADA AL 30-12-25.pdf | desc: PAGO A CTA. AAEE- ACT. AL 30/12/2025
 label: RG Nº 13/2016 | value: /informacionFisc/resolucionesPopUp/2016/RG13-2016 - Riesgo Fiscal - Act.02-23.pdf | desc: Riesgo Fiscal-Act.02-23
-label: RG Nº 20/2020 | value: /informacionFisc/resolucionesPopUp/2020/RG20-2020 - SIRTAC - Act.10-20.pdf | desc: SIRTAC-Act.10-20
+label: RG Nº 20/2020 | value: /informacionFisc/resolucionesPopUp/2020/RG20-2020 - SIRTAC - Act.12-26.pdf | desc: SIRTAC-Act.12-2026
 label: RG Nº 16/2022 | value: /informacionFisc/resolucionesPopUp/2022/RG16-2022 - Nomenclador AAEE - Act.01-22.pdf | desc: Nomenclador Activ.-Act.01-22
 label: RG N° 16/2022 - Anexo I | value: /informacionFisc/resolucionesPopUp/2022/RG16-2022 - Anexo I - Juridicc. -Act.01-22.pdf | desc: Nomenclador Jurisd.-Act.01-22
 label: RG N° 16/2022 - Anexo II | value: /informacionFisc/resolucionesPopUp/2022/RG16-2022 - Anexo II - CCMM - Act.01-22.pdf | desc: Nomenclador CCMM-Act.01-22

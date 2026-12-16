@@ -36,7 +36,7 @@ Ejemplos:
 [https://www.arca.gob.ar/ws/WSBFE/ejemplos/wsbfe_cliente_dotnet2-13.04.24.zip]
 Carta de Porte Electrónica (WSCPE)
 Manual del desarrollador:
-Versión 2.2.2 [https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf]
+Versión 2.2.3 [https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf]
 Certificados DNRPA (WSCTA)
 Permite la consulta por parte de la Dirección Nacional de los Registros de la Propiedad Automotor de los certificados CETA (Certificado de Transferencia de Automotores).
 Manual para el desarrollador [https://www.arca.gob.ar/ws/WSCTA/WSCTA-ManualParaElDesarrollador.pdf]
@@ -304,7 +304,7 @@ DOCUMENTO https://www.arca.gob.ar/ws/agrREPROWEB/manual_desarrollador_wsagr.pdf 
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/WSBFE - Manual para el desarrollador_V1_1.pdf | tamaño 2161990 | modificado 13/08/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/WSBFE-GuiaAdicionalParaElProgramador.pdf | tamaño 119379 | modificado 17/07/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSBFE/ejemplos/wsbfe_cliente_dotnet2-13.04.24.zip | tamaño 181149 | modificado 20/02/2019
-DOCUMENTO https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf | tamaño 5591631 | modificado 30/11/2026
+DOCUMENTO https://www.arca.gob.ar/ws/documentos/manual-wscpe.pdf | tamaño 5594694 | modificado 15/12/2026
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/WSCTA-ManualParaElDesarrollador.pdf | tamaño 707712 | modificado 13/08/2025
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/README.txt | tamaño 399 | modificado 20/02/2019
 DOCUMENTO https://www.arca.gob.ar/ws/WSCTA/ejemplos/wscta-client-php.zip | tamaño 3676 | modificado 20/02/2019
