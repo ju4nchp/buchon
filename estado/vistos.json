@@ -81,7 +81,8 @@
    "fbf39a88d2",
    "2c88cd0ea4",
    "b304446528",
-   "a612e16ab2"
+   "a612e16ab2",
+   "d55c1e0ec7"
   ],
   "arca_ws_factura": [],
   "arca_ws_catalogo": [],
@@ -220,7 +221,8 @@
    "7511",
    "7513",
    "7514",
-   "7515"
+   "7515",
+   "7516"
   ]
  },
  "fallas": {
@@ -249,7 +251,7 @@
   "arca_sire_normativa": 0,
   "arba_rn_2026": 0,
   "arba_rn_indice": 0,
-  "arba_rn_normas_gba": 1,
+  "arba_rn_normas_gba": 0,
   "arba_padron_sujeto": 0,
   "arba_normativa_agentes": 0,
   "comarb_rg_2026": 0,
