@@ -124,5 +124,12 @@
   "impacto": "bajo",
   "resumen": "La Ley 7019 (sancionada el 3/12/2026, publicada en el Boletín Oficial de la Ciudad el 16/12/2026) modifica el Código Fiscal para 2027. Incorpora los artículos 12 bis y 12 ter sobre responsables sustitutos, incluido el contratante, pagador o usuario de contribuyentes no residentes, y faculta a AGIP a designarlos; cambia la conversión de moneda extranjera de la base imponible (tipo de cambio oficial del día hábil anterior al hecho imponible, o tipo vendedor del Banco Nación) y varias bonificaciones y exenciones. En lo que se pudo leer (las primeras 12 páginas) no hay cambios a los regímenes de retención y percepción de IIBB ni a e-ARCIBA. Los responsables sustitutos dependen de que AGIP los reglamente.",
   "link": "https://api-restboletinoficial.buenosaires.gob.ar/download/5450654"
+ },
+ {
+  "fecha": "18/12/2026",
+  "titulo": "ARCA publicó en homologación la versión 4.2 del manual de ws_sr_constancia_inscripcion con getPersona_v3",
+  "impacto": "bajo",
+  "resumen": "El manual 4.2 (historial: 25/11/2026) agrega los métodos getPersona_v3 y getPersonaList_v3, que según el catálogo incorporan jurisdicciones adheridas y actividades provinciales. Está disponible para homologación hasta el 31/01/2027 y desde febrero de 2027 el método nuevo va a estar productivo en convivencia con los anteriores. El manual no anuncia la baja de getPersona_v2 ni cambia ese método; la versión productiva sigue siendo la 4.1.",
+  "link": "https://www.arca.gob.ar/ws/documentacion/catalogo.asp"
  }
 ]
