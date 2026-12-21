@@ -24,7 +24,7 @@ Características generales
 La registración electrónica de las operaciones se realiza por mes calendario y debe cumplir el principio general de integridad, correlatividad y consecutividad, tanto de las operaciones como de los períodos.
 El contribuyente puede efectuar los ajustes, modificaciones, incorporaciones y/o eliminación de aquellos datos y/o comprobantes que el sistema pone a su disposición en el módulo "Registración Electrónica de Operaciones" y que considere omitidos y/o erróneos. En la misma aplicación puede, además, ingresar los ajustes al crédito y al débito fiscal expuestos que estime pertinentes.
 El contribuyente y/o responsable debe confirmar y finalizar la registración de sus operaciones en el sistema, la que tendrá carácter de declaración jurada.
-La obligación de efectuar la registración debe cumplirse incluso cuando no se hayan efectuado operaciones, en cuyo caso se deberá informar la novedad "SIN MOVIMIENTO" en el Módulo Registración electrónica de Operaciones.
+La obligación de efectuar la registración debe cumplirse incluso cuando no se hayan efectuado operaciones, en cuyo caso se deberá informar la novedad "SIN MOVIMIENTO" en el Módulo Registración Electrónica de Operaciones.
 Operaciones comprendidas
 Los sujetos alcanzados se encuentran obligados a realizar la registración electrónica de las siguientes operaciones, sean o no generadoras de crédito o débito fiscal:
 Compras, cesiones, locaciones y prestaciones recibidas e importaciones definitivas de bienes y servicios -así como todo otro concepto facturado o liquidado por separado, relacionado con las mismas o con su forma de pago-.
@@ -86,7 +86,7 @@ Si se desea realizar una carga manual, se podrá seleccionar de un menú despleg
 Manuales
 Manual del usuario [https://www.arca.gob.ar/iva/documentos/libro-de-iva-digita-manual-del-usuario.pdf]
 Manual para el desarrollador – Modalidades especiales de registración [https://www.arca.gob.ar/iva/documentos/libro-iva-digital-modalidades-especiales-de-registracion.pdf] Modalidades especiales de registración - anexo I - Liquidación de granos [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-I.pdf]
-Modalidades especiales de registración - anexo II - Liquidación de compra de caña de azucar [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-II.pdf]
+Modalidades especiales de registración - anexo II - Liquidación de compra de caña de azúcar [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-II.pdf]
 Modalidades especiales de registración - anexo III - Liquidación avícola/ pecuaria [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-III.pdf]
 Modalidades especiales de registración - anexo IV - Liquidaciones de tabaco [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-IV.pdf]
 Modalidades especiales de registración - anexo V - Liquidaciones de leche [https://www.arca.gob.ar/iva/documentos/MODALIDADES-ESPECIALES-DE-REGISTRACION-ANEXO-V.pdf]

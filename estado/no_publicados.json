@@ -131,5 +131,19 @@
   "impacto": "bajo",
   "resumen": "El manual 4.2 (historial: 25/11/2026) agrega los métodos getPersona_v3 y getPersonaList_v3, que según el catálogo incorporan jurisdicciones adheridas y actividades provinciales. Está disponible para homologación hasta el 31/01/2027 y desde febrero de 2027 el método nuevo va a estar productivo en convivencia con los anteriores. El manual no anuncia la baja de getPersona_v2 ni cambia ese método; la versión productiva sigue siendo la 4.1.",
   "link": "https://www.arca.gob.ar/ws/documentacion/catalogo.asp"
+ },
+ {
+  "fecha": "21/12/2026",
+  "titulo": "Ley 27835: productos de mandioca pasan a la alícuota reducida de IVA",
+  "impacto": "bajo",
+  "resumen": "La Ley 27835 suma como punto 10 del inciso a) del cuarto párrafo del art. 28 de la Ley de IVA la fécula de mandioca (NCM 1108.14.00), la harina y fariña de mandioca (NCM 1106.20.00) y los productos de panadería, pastelería, galletería y demás alimentos elaborados total o parcialmente con farináceos de mandioca. Rige para los hechos imponibles desde el primer día del segundo mes siguiente al de su publicación (publicada en el BO el 21/12/2026). No cambia códigos ni alícuotas existentes: la de 10,5% ya está en la localización.",
+  "link": "https://s3.arsat.com.ar/cdn-bo-001/pdf-del-dia/primera.pdf"
+ },
+ {
+  "fecha": "21/12/2026",
+  "titulo": "COMARB publicó la versión 10 del listado de agentes de SIRCIP",
+  "impacto": "bajo",
+  "resumen": "El listado de agentes de SIRCIP pasó a la versión 10 (18/12/2026), con 969 agentes y su período de inicio (12/2026 a 3/2027 en los casos vistos). El listado aclara que la incorporación la define cada jurisdicción de forma progresiva y que los agentes no incluidos siguen con los regímenes vigentes. Son altas con nombre y apellido; no cambia el régimen.",
+  "link": "https://www.ca.gob.ar/sistemas/sircip"
  }
 ]

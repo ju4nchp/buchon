@@ -1,4 +1,5 @@
 count: 1 | haveResult: True
+codigo: 10000 | fecha: 2026-12-22T03:00:00.000Z | titulo: Resumen de Gestión 2020-2026 | resumen: La Dirección General de Rentas de Salta presenta un recorrido por los principales avances y transformaciones de los últimos seis años. | descripcion: /Institucional/ResumenGestion | imagenNoticiaPortadaRef: 1 | uriImagenNoticiaPortadaRef: imagenes/assets/carousel/images/resumen_gestion_2020_2026.png | imagenNoticiaRef: False | imagenHomeRef: False | prioridad: 1 | estado: 1
 codigo: 9926 | fecha: 2026-11-16T03:00:00.000Z | titulo: Incorporación del Impuesto de Sellos a Planes de Pago | imagenNoticiaPortadaRef: 1 | uriImagenNoticiaPortadaRef: imagenes/assets/carousel/images/Incorporacion del Impuesto de Sellos a Planes de Pago.jpeg | imagenNoticiaRef: False | imagenHomeRef: False | prioridad: 1 | estado: 1
 Incorporación del Impuesto de Sellos a Planes de Pago
 Se encuentra disponible la incorporación del Impuesto de Sellos dentro de la opción de Planes de Facilidades de Pago del sitio web, con los siguientes alcances:
