@@ -145,5 +145,12 @@
   "impacto": "bajo",
   "resumen": "El listado de agentes de SIRCIP pasó a la versión 10 (18/12/2026), con 969 agentes y su período de inicio (12/2026 a 3/2027 en los casos vistos). El listado aclara que la incorporación la define cada jurisdicción de forma progresiva y que los agentes no incluidos siguen con los regímenes vigentes. Son altas con nombre y apellido; no cambia el régimen.",
   "link": "https://www.ca.gob.ar/sistemas/sircip"
+ },
+ {
+  "fecha": "23/12/2026",
+  "titulo": "AGIP publicó el Código Fiscal (Ley 7019/2026) y la Ley Impositiva (Ley 7020/2026) para 2027",
+  "impacto": "bajo",
+  "resumen": "En el listado de leyes 2026 de AGIP aparecieron la Ley 7019/2026 (Código Fiscal para el año 2027), la Ley 7020/2026 (Ley Impositiva para el año 2027) y la Ley 7021/2026 (Ley Arancelaria). No se pudo leer el texto: la página de cada ley no devolvió contenido. No se sabe si cambian algo de los regímenes de recaudación de Ingresos Brutos (e-ARCIBA) o de los padrones.",
+  "link": "https://www.agip.gob.ar/normativa/leyes/2026/ley-n-70202026"
  }
 ]

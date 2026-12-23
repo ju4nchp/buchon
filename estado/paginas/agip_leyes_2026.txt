@@ -1,3 +1,6 @@
 id: 3293 | title: Ley N° 6942/2026 | path: normativa/leyes/2026/ley-n-69422026 | description: Se incorpora la Cláusula Transitoria Primera al Anexo de la Ley N° 6927.
 id: 3298 | title: Ley N° 6943/2026 | path: normativa/leyes/2026/ley-n-69432026 | description: Se modifica el artículo 233 del Código Fiscal de la Ciudad Autónoma de Buenos Aires.
 id: 3323 | title: Ley N° 6948/2026 | path: normativa/leyes/2026/ley-n-69482026 | description: Se sustituye los artículos 3°, 5°, 6°, 8°, 9°, 10, 11 y el texto del artículo 89 del Anexo de la Ley 6927 y su modificatoria Ley 6942.
+id: 3419 | title: Ley N° 7019/2026 | path: normativa/leyes/2026/ley-n-70192026 | description: Código Fiscal para el año 2027.
+id: 3420 | title: Ley N° 7020/2026 | path: normativa/leyes/2026/ley-n-70202026 | description: Ley Impositiva para el año 2027.
+id: 3421 | title: Ley N° 7021/2026 | path: normativa/leyes/2026/ley-n-70212026 | description: Derechos, rentas diversas, arrendamientos, cánones y demás tarifas de la Ciudad Autónoma de Buenos Aires se abonan conforme a las alícuotas y valores determinados en la Ley Arancelaria.
