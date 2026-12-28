@@ -55,6 +55,10 @@ Bonificaciones Impuestos Inmobiliario y a los Automotores y Rodados.
 Resoluciones Generales
 Nro Sumario 111/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG111_26.pdf]
 Prórroga de vencimientos.
+110/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG110_26.pdf]
+Complementaria RG (DGR) Nº 98/14. Contribuyentes excluidos como sujetos pasibles de percepción y retención.
+109/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG109_26.pdf]
+Complementaria RG (DGR) Nº 98/14. Contribuyentes excluidos como sujetos pasibles de percepción y retención.
 107/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG107_26.pdf]
 Prórroga de vencimientos. Pago anual anticipado 2027.
 106/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG106_26.pdf]
@@ -172,6 +176,8 @@ DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/noveda
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2910_26.pdf | tamaño 115169 | modificado 02/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2547_26.pdf | tamaño 137651 | modificado 18/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG111_26.pdf | tamaño 151048 | modificado 23/12/2026
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG110_26.pdf | tamaño 2635200 | modificado 28/12/2026
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG109_26.pdf | tamaño 2326805 | modificado 28/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG107_26.pdf | tamaño 147220 | modificado 22/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG106_26.pdf | tamaño 151437 | modificado 22/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG104_26.pdf | tamaño 148704 | modificado 09/12/2026
