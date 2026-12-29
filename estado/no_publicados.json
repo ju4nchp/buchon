@@ -152,5 +152,12 @@
   "impacto": "bajo",
   "resumen": "En el listado de leyes 2026 de AGIP aparecieron la Ley 7019/2026 (Código Fiscal para el año 2027), la Ley 7020/2026 (Ley Impositiva para el año 2027) y la Ley 7021/2026 (Ley Arancelaria). No se pudo leer el texto: la página de cada ley no devolvió contenido. No se sabe si cambian algo de los regímenes de recaudación de Ingresos Brutos (e-ARCIBA) o de los padrones.",
   "link": "https://www.agip.gob.ar/normativa/leyes/2026/ley-n-70202026"
+ },
+ {
+  "fecha": "29/12/2026",
+  "titulo": "AGIP prorrogó al 30/06/2027 la adecuación de sistemas para discriminar Ingresos Brutos en comprobantes a consumidores finales (Res. 578/AGIP/26)",
+  "impacto": "bajo",
+  "resumen": "La Resolución 578/AGIP/26 prorroga hasta el 30 de junio de 2027 el plazo para que los contribuyentes adecúen sus sistemas técnicos e informáticos a la Resolución 169/AGIP/26 y sus modificatorias (284, 312 y 339/AGIP/26). Esa norma obliga a discriminar la incidencia del Impuesto sobre los Ingresos Brutos en los comprobantes emitidos a consumidores finales por operaciones en la Ciudad, en el marco del Régimen de Transparencia Fiscal al Consumidor. El plazo anterior vencía el 1 de enero de 2027. La resolución no cambia el contenido de la obligación, solo la fecha.",
+  "link": "https://api-restboletinoficial.buenosaires.gob.ar/download/5468169"
  }
 ]

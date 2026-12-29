@@ -53,9 +53,7 @@ Montos fijados para Período Fiscal 2027. Exención segundo párrafo inciso 8. a
 2547/3 (MEyP)-2026 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2547_26.pdf]
 Bonificaciones Impuestos Inmobiliario y a los Automotores y Rodados.
 Resoluciones Generales
-Nro Sumario 111/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG111_26.pdf]
-Prórroga de vencimientos.
-110/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG110_26.pdf]
+Nro Sumario 110/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG110_26.pdf]
 Complementaria RG (DGR) Nº 98/14. Contribuyentes excluidos como sujetos pasibles de percepción y retención.
 109/26 [https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG109_26.pdf]
 Complementaria RG (DGR) Nº 98/14. Contribuyentes excluidos como sujetos pasibles de percepción y retención.
@@ -175,7 +173,6 @@ DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/noveda
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2974_26.pdf | tamaño 207195 | modificado 04/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2910_26.pdf | tamaño 115169 | modificado 02/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/DCTO2547_26.pdf | tamaño 137651 | modificado 18/12/2026
-DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG111_26.pdf | tamaño 151048 | modificado 23/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG110_26.pdf | tamaño 2635200 | modificado 28/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG109_26.pdf | tamaño 2326805 | modificado 28/12/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/RG107_26.pdf | tamaño 147220 | modificado 22/12/2026
@@ -192,5 +189,5 @@ DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/noveda
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/Resolucion232_26.pdf | tamaño 244943 | modificado 22/07/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/novedades/Resolucion202_26.pdf | tamaño 1528402 | modificado 26/06/2026
 DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/tabla_anexo_2026.pdf | tamaño 1986737 | modificado 10/12/2026
-DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/ctp.pdf | tamaño 929164 | modificado 07/09/2026
-DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf | tamaño 539819 | modificado 10/09/2026
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/ctp.pdf | tamaño 1100236 | modificado 29/12/2026
+DOCUMENTO https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf | tamaño 368464 | modificado 29/12/2026
