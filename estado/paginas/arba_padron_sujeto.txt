@@ -98,7 +98,6 @@ Opciones de contacto [https://web.arba.gov.ar/contacto]
 Whatsapp al +54 9 221 600 1012 [https://api.whatsapp.com/send?phone=5492216001012]
 Derechos reservados © 2023 ARBA ® - Versión 10.1 [https://web.arba.gov.ar/aviso-legal]
 Notificaciones
-[https://api.whatsapp.com/send?phone=5492216001012] [https://www.facebook.com/arbaoficial] [https://www.instagram.com/arba_oficial/] [https://twitter.com/arba]
 Solicitá tu turno [https://www.arba.gov.ar/Gestionar/GuiaTramitesResumida.asp?op=TurnUsuSinAutenticar&idOrg=]
 Boleta por mail [https://app.arba.gov.ar/Suscripciones/FormInscripcion.do?tipoServicio=1]
 Nuevo Plan de Pagos [https://www.arba.gov.ar/nuevoplandepagos/]

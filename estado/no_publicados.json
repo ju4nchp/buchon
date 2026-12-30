@@ -159,5 +159,12 @@
   "impacto": "bajo",
   "resumen": "La Resolución 578/AGIP/26 prorroga hasta el 30 de junio de 2027 el plazo para que los contribuyentes adecúen sus sistemas técnicos e informáticos a la Resolución 169/AGIP/26 y sus modificatorias (284, 312 y 339/AGIP/26). Esa norma obliga a discriminar la incidencia del Impuesto sobre los Ingresos Brutos en los comprobantes emitidos a consumidores finales por operaciones en la Ciudad, en el marco del Régimen de Transparencia Fiscal al Consumidor. El plazo anterior vencía el 1 de enero de 2027. La resolución no cambia el contenido de la obligación, solo la fecha.",
   "link": "https://api-restboletinoficial.buenosaires.gob.ar/download/5468169"
+ },
+ {
+  "fecha": "30/12/2026",
+  "titulo": "ARCA reemplazó la guía «¿Cómo obtener el Certificado Digital para entorno de producción?» de WSAA",
+  "impacto": "bajo",
+  "resumen": "El PDF pasó de 720034 a 756978 bytes y figura modificado el 30/12/2026. El documento no tiene historial de versiones; describe paso a paso el trámite en el portal (Administración de Certificados Digitales, alias, subir el CSR según cert-req-howto.txt, descargar el certificado). La especificación técnica del WSAA (1.2.2) y el manual del desarrollador no cambiaron y siguen con fecha 15/07/2025, igual que las URLs de los servicios.",
+  "link": "https://www.arca.gob.ar/ws/WSAA/wsaa_obtener_certificado_produccion.pdf"
  }
 ]
