@@ -166,5 +166,12 @@
   "impacto": "bajo",
   "resumen": "El PDF pasó de 720034 a 756978 bytes y figura modificado el 30/12/2026. El documento no tiene historial de versiones; describe paso a paso el trámite en el portal (Administración de Certificados Digitales, alias, subir el CSR según cert-req-howto.txt, descargar el certificado). La especificación técnica del WSAA (1.2.2) y el manual del desarrollador no cambiaron y siguen con fecha 15/07/2025, igual que las URLs de los servicios.",
   "link": "https://www.arca.gob.ar/ws/WSAA/wsaa_obtener_certificado_produccion.pdf"
+ },
+ {
+  "fecha": "31/12/2026",
+  "titulo": "COMARB publicó la versión 11 del listado de agentes de SIRCIP",
+  "impacto": "bajo",
+  "resumen": "El PDF «SIRCIP - Listado de Agentes» pasó a la versión 11, fechada el 31/12/2026, con 968 agentes (la versión 10 tenía 969). Cada agente figura con su período de inicio (12/2026 para la mayoría, otros en 1/2027, 2/2027 o 3/2027) y hay una columna de período de baja, sin valores en las páginas leídas. El documento repite que la incorporación la definen las jurisdicciones de forma progresiva y que los agentes no incluidos siguen con los regímenes vigentes. No detalla qué agentes se agregaron o se quitaron; no cambia el régimen ni el diseño de registro.",
+  "link": "https://www.ca.gob.ar/sistemas/sircip"
  }
 ]
