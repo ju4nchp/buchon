@@ -43,5 +43,10 @@
   "fecha": "16/12/2026",
   "titulo": "ARCA reemplazó otra vez el manual del web service de SIRE y la especificación del archivo de emisión por lote",
   "link": "https://www.arca.gob.ar/sire/ayuda/manuales.asp"
+ },
+ {
+  "fecha": "01/01/2027",
+  "titulo": "ARBA actualizó el monto mínimo para emitir el COT: $12.674.489 desde 2027",
+  "link": "https://web.arba.gov.ar/agente/cot"
  }
 ]

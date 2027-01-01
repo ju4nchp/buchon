@@ -7,11 +7,11 @@ Vencimientos [https://web.arba.gov.ar/#anclaVencimientos]
 Trámites [https://web.arba.gov.ar/#Tramites]
 Micrositios [https://web.arba.gov.ar/#anclaGrandesContribuyentes]
 Centro de Ayuda [https://web.arba.gov.ar/#CentroDeAyuda]
-NUEVO PLAN DE PAGOS [https://www.arba.gov.ar/nuevoplandepagos/]
 [https://web.arba.gov.ar/biblioteca-legal]
 COT [https://web.arba.gov.ar/agente/cot] [https://web.arba.gov.ar/agente/cot]
 [https://web.arba.gov.ar/atencion]
 [https://web.arba.gov.ar/buscar]
+A partir de 2027 el monto mínimo para la emisión del COT será de $12.674.489
 COT
 ¿Qué es el Código de Operación de Traslado?
 El Código de Operación de Traslado (COT) es un régimen por el cual deben informarse los datos de las operaciones vinculadas al transporte de bienes dentro del territorio provincial. También corresponde al transporte de bienes cuyo lugar de origen o destino se encuentre entre la provincia de Buenos Aires y las jurisdicciones que adhieran a Convenios con esta Agencia.
@@ -32,7 +32,7 @@ Excepciones
 ¿Cuándo debe cumplirse?
 La obligación de amparar el traslado o transporte de bienes en el territorio provincial mediante un Código de Operación de Transporte establecida en el artículo 41 del Código Fiscal deberá cumplirse, exclusivamente, cuando se transporten o trasladen por tierra:
 Régimen General
-Bienes cuyo valor sea igual o superior a la suma de PESOS NUEVE MILLONES QUINIENTOS VEINTINUEVE MIL SEISCIENTOS NOVENTA Y UNO ($9.529.691)., o cuyo peso sea igual o superior a los cuatro mil quinientos kilogramos (4.500 kg). (Ver tabla años anteriores) [https://www.arba.gov.ar/archivos/Tramites/CotTabla.html]
+Bienes cuyo valor sea igual o superior a la suma de PESOS DOCE MILLONES SEISCIENTOS SETENTA Y CUATRO MIL CUATROCIENTOS OCHENTA Y NUEVE ($12.674.489).*, o cuyo peso sea igual o superior a los cuatro mil quinientos kilogramos (4.500 kg). (Ver tabla años anteriores) [https://www.arba.gov.ar/archivos/Tramites/CotTabla.html]
 Régimen Especial
 Alguna de las especies de bienes que se detallan en los Anexos I y II de la Resolución Normativa 31/19 [https://www.arba.gov.ar/Intranet/Legislacion/Normas/Resoluciones/2019/Res031-19.pdf] y sus modificatorias según los pesos allí previstos.
 En todos los casos, los pesos o el valor mínimo establecidos deberán ser tenidos en cuenta en el origen del viaje, considerando la totalidad de bienes a transportar en su conjunto, independientemente de la cantidad de destinatarios.
